@@ -1,0 +1,23 @@
+# ---- 用户数据 (绝不上传: 含收藏/历史/进度, 属隐私) ----
+favorites.db
+
+# ---- 离线词典 (体积大, 由 build_dict.py 生成, 让使用者自行构建) ----
+ecdict.db
+ecdict.csv
+
+# ---- 发音缓存 (本地运行时生成) ----
+cache/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
